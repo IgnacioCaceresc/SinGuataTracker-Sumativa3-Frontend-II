@@ -3,6 +3,8 @@ import CategoryFilter from '../components/CategoryFilter';
 import WorkoutCard from '../components/WorkoutCard';
 import WorkoutForm from '../components/WorkoutForm';
 
+const API_BASE = `${process.env.PUBLIC_URL}/api/workouts`;
+
 function WorkoutListPage() {
   const [workouts, setWorkouts] = useState([]);
   const [selectedCategory, setSelectedCategory] = useState('Todas');
@@ -14,7 +16,7 @@ function WorkoutListPage() {
     setLoading(true);
     setError('');
     try {
-      const response = await fetch('/api/workouts');
+      const response = await fetch(API_BASE);
       if (!response.ok) {
         const errorData = await response.json().catch(() => ({}));
         throw new Error(
@@ -35,7 +37,7 @@ function WorkoutListPage() {
   }, [fetchWorkouts]);
 
   const handleCreateWorkout = async (payload) => {
-    const response = await fetch('/api/workouts', {
+    const response = await fetch(API_BASE, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),
@@ -55,7 +57,7 @@ function WorkoutListPage() {
   const handleToggleComplete = async (id) => {
     setActionFeedback('');
     try {
-      const response = await fetch(`/api/workouts/${id}/toggle`, {
+      const response = await fetch(`${API_BASE}/${id}/toggle`, {
         method: 'PATCH',
       });
       if (!response.ok) {

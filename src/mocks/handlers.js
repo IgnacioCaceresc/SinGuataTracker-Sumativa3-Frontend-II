@@ -101,7 +101,7 @@ export const resetMockDb = () => {
 
 export const handlers = [
   // Listado REST (category=error fuerza un 500 para probar manejo de errores)
-  http.get('/api/workouts', ({ request }) => {
+  http.get('*/api/workouts', ({ request }) => {
     const url = new URL(request.url);
     const category = url.searchParams.get('category');
 
@@ -120,7 +120,7 @@ export const handlers = [
     return HttpResponse.json(filtered, { status: 200 });
   }),
 
-  http.post('/api/workouts', async ({ request }) => {
+  http.post('*/api/workouts', async ({ request }) => {
     const body = await request.json();
     const title = body?.title?.trim();
     const duration = Number(body?.duration);
@@ -190,7 +190,7 @@ export const handlers = [
     return HttpResponse.json(newWorkout, { status: 201 });
   }),
 
-  http.patch('/api/workouts/:id/toggle', ({ params }) => {
+  http.patch('*/api/workouts/:id/toggle', ({ params }) => {
     const { id } = params;
     const found = workoutsDb.find((w) => w.id === id);
 

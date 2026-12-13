@@ -12,6 +12,9 @@ async function enableMocking() {
   }
   const { worker } = await import('./mocks/browser');
   await worker.start({
+    serviceWorker: {
+      url: `${process.env.PUBLIC_URL}/mockServiceWorker.js`,
+    },
     onUnhandledRequest: 'bypass',
   });
 }
@@ -21,7 +24,7 @@ enableMocking().then(() => {
   root.render(
     <React.StrictMode>
       <ApolloProvider client={client}>
-        <BrowserRouter>
+        <BrowserRouter basename={process.env.PUBLIC_URL}>
           <App />
         </BrowserRouter>
       </ApolloProvider>

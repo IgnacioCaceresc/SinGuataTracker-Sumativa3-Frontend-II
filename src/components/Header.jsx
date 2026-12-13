@@ -7,7 +7,7 @@ function Header() {
       <div className="header-inner">
         <Link to="/" className="brand" data-testid="brand-link">
           <img
-            src="/logo.png"
+            src={`${process.env.PUBLIC_URL}/logo.png`}
             alt="Logo SinGuataTracker"
             className="brand-logo"
           />

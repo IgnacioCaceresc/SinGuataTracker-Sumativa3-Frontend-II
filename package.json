@@ -1,6 +1,7 @@
 {
   "name": "fitness-ignacio-caceres-pfy2202",
   "version": "1.0.0",
+  "homepage": "https://IgnacioCaceresc.github.io/SinGuataTracker-Sumativa3-Frontend-II",
   "description": "SinGuataTracker — Aplicación web de seguimiento de entrenamientos con React, REST, GraphQL (Apollo Client), MSW, Jest, React Testing Library, Cypress y ESLint - Actividad Sumativa Semana 8 (PFY2202)",
   "private": true,
   "dependencies": {
