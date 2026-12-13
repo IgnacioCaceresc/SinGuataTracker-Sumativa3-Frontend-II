@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/SinGuataTracker-Sumativa3-Frontend-II/static/css/main.6a0ba452.css",
+    "main.js": "/SinGuataTracker-Sumativa3-Frontend-II/static/js/main.3b36de2b.js",
+    "static/js/209.f9ba15d9.chunk.js": "/SinGuataTracker-Sumativa3-Frontend-II/static/js/209.f9ba15d9.chunk.js",
+    "static/js/502.500d9330.chunk.js": "/SinGuataTracker-Sumativa3-Frontend-II/static/js/502.500d9330.chunk.js",
+    "static/js/16.c813f4e8.chunk.js": "/SinGuataTracker-Sumativa3-Frontend-II/static/js/16.c813f4e8.chunk.js",
+    "index.html": "/SinGuataTracker-Sumativa3-Frontend-II/index.html",
+    "main.6a0ba452.css.map": "/SinGuataTracker-Sumativa3-Frontend-II/static/css/main.6a0ba452.css.map",
+    "main.3b36de2b.js.map": "/SinGuataTracker-Sumativa3-Frontend-II/static/js/main.3b36de2b.js.map",
+    "209.f9ba15d9.chunk.js.map": "/SinGuataTracker-Sumativa3-Frontend-II/static/js/209.f9ba15d9.chunk.js.map",
+    "502.500d9330.chunk.js.map": "/SinGuataTracker-Sumativa3-Frontend-II/static/js/502.500d9330.chunk.js.map",
+    "16.c813f4e8.chunk.js.map": "/SinGuataTracker-Sumativa3-Frontend-II/static/js/16.c813f4e8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6a0ba452.css",
+    "static/js/main.3b36de2b.js"
+  ]
+}
